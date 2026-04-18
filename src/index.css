@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg-base: #F8F7F0;
+  --color-accent: #0D9488;
+  --color-accent-hover: #0F766E;
+  --color-charcoal: #1F2937;
+  --color-charcoal-light: #374151;
+  
+  --radius-custom: 32px;
+  
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-charcoal font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-glass;
+  }
+  
+  .glass-dark {
+    @apply bg-charcoal/90 backdrop-blur-md border border-white/10 shadow-glass;
+  }
+}
